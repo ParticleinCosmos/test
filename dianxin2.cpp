@@ -8,11 +8,11 @@ int main() {
     cin >> s;
     vector<int> pos(128);//pos[i]表示字符i的位置，包含所有ASCII字符
     string target="RGB";
-    for(int i=0;i<3;i++){
+    for(int i=0;i<3;i++){//i<target.size()
         pos[target[i]]=i;
     }
     vector<int> perm(3);//perm[i]表示输入字符串s的第i个字符的应该的排列顺序
-    for(int i=0;i<3;i++){
+    for(int i=0;i<3;i++){//i<s.size()
         perm[i]=pos[s[i]];
     }
     vector<bool> used(3,false);//used[i]表示第i个字符是否已经被使用
